@@ -1,0 +1,1 @@
+{"description":"Normalize messy international phone numbers to E.164 (make.fun bounty entry).","engines":{"node":">=22"},"main":"main.ts","name":"fastest-phone-normalizer","private":true,"scripts":{"bench":"node bench.js","start":"node main.ts","test":"node test.js"},"type":"module","version":"1.0.0"}
